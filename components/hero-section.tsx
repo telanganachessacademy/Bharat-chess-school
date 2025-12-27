@@ -82,7 +82,7 @@ export function HeroSection() {
               <Sparkles className="w-4 h-4 text-blue-500" />
             </div>
 
-            <h1 className="text-5xl sm:text-6xl md:text-7xl font-black text-slate-900 leading-[1.1] tracking-tight">
+            <h1 className="text-5xl sm:text-4xl md:text-5xl font-black text-slate-900 leading-[1.1] tracking-tight">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1a5f5f] via-[#2E7D32] to-[#1976D2]">
                 Bharat Chess School
               </span>
