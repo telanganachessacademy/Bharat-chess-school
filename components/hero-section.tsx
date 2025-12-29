@@ -14,6 +14,7 @@ export function HeroSection() {
 
   const heroImages = [
     "/hero-1.jpg",
+    "/hero-1.jpg",
     "/hero-2.jpg",
     "/hero-3.jpg",
     "/hero-5.jpg",
@@ -180,13 +181,12 @@ export function HeroSection() {
               <div className="absolute -bottom-6 -left-8 bg-white/95 backdrop-blur-md px-6 py-4 rounded-2xl shadow-xl border border-white flex items-center gap-4 animate-bounce-slow z-20">
                 <div className="bg-green-100 p-3 rounded-full"><Award className="w-8 h-8 text-green-600" /></div>
                 <div>
-                  <p className="text-sm text-slate-500 font-bold uppercase tracking-wider">Join The</p>
-                  <p className="text-xl font-black text-slate-800">Champions</p>
+                  <p className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Join The</p>
+                  <p className="text-lg font-black text-slate-800">Champions</p>
                 </div>
               </div>
             </div>
           </div>
-
         </div>
       </div>
 
