@@ -64,7 +64,7 @@ export function TestimonialsSection() {
             <MessageCircle className="w-3 h-3" />
             <span>Community Feedback</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+          <h2 className="text-4xl md:text-4xl font-bold text-slate-900 mb-6">
             Stories from the <span className="text-blue-600">Board</span>
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">

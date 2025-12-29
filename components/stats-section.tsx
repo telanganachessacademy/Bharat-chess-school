@@ -141,7 +141,7 @@ export function StatsSection() {
           <div className="inline-block mb-4 px-4 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-bold tracking-widest uppercase">
             Proven Results
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+          <h2 className="text-4xl md:text-4xl font-bold text-slate-900 mb-6">
             Our Numbers Speak
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">

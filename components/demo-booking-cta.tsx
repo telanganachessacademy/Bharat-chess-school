@@ -67,7 +67,7 @@ export function DemoBookingCTA() {
                 <span>First Move is On Us</span>
               </div>
               
-              <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight">
+              <h2 className="text-4xl md:text-4xl font-bold text-white leading-tight">
                 Experience the <br/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-200">
                   Bharat Chess Method

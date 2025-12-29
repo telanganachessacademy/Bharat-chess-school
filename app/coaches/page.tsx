@@ -79,7 +79,7 @@ export default function CoachesPage() {
           <Badge className="mb-6 bg-blue-900/50 text-blue-300 border-blue-800 px-4 py-1.5 text-sm uppercase tracking-wider">
             World-Class Faculty
           </Badge>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-white tracking-tight">
+          <h1 className="text-5xl md:text-6xl lg:text-4xl font-bold mb-6 text-white tracking-tight">
             Meet Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-orange-400">Mentors</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
@@ -236,7 +236,7 @@ export default function CoachesPage() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 text-center">
           <div className="bg-gradient-to-br from-blue-50 to-orange-50 rounded-[2.5rem] p-12 md:p-16 border border-blue-100">
-            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6">Train with the Best</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Train with the Best</h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto mb-8">
               Don't just play chess, master it. Book a free 1-on-1 assessment with our head coach today.
             </p>

@@ -59,7 +59,7 @@ export function TeamSection() {
           <div className="inline-block px-3 py-1 mb-4 text-xs font-bold tracking-wider text-blue-600 uppercase bg-blue-100 rounded-full">
             The Grandmasters
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+          <h2 className="text-4xl md:text-4xl font-bold text-slate-900 mb-6">
             Meet Your <span className="text-blue-600">Mentors</span>
           </h2>
           <p className="text-lg text-slate-600 leading-relaxed">
