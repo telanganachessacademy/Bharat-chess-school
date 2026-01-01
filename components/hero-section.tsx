@@ -92,7 +92,7 @@ export function HeroSection() {
             {/* Animated Badge */}
             <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-emerald-200 text-emerald-800 px-4 py-2 rounded-full text-sm font-bold shadow-md animate-bounce-slow">
               <Crown className="w-4 h-4 text-emerald-600" />
-              <span>Whatsapp 98 64 64 64 81</span>
+              <span>Whatsapp +91 98 64 64 64 81</span>
               <Sparkles className="w-4 h-4 text-orange-500" />
             </div>
 
