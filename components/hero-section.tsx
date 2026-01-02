@@ -37,7 +37,7 @@ export function HeroSection() {
     {
       href: "https://meet.google.com/wuk-nfie-mgx",
       icon: Play,
-      label: "Call Naresh",
+      label: "NARESH NAIK",
       bg: "from-purple-500 to-fuchsia-600",
     },
     {
@@ -92,7 +92,7 @@ export function HeroSection() {
             {/* Animated Badge */}
             <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-emerald-200 text-emerald-800 px-4 py-2 rounded-full text-sm font-bold shadow-md animate-bounce-slow">
               <Crown className="w-4 h-4 text-emerald-600" />
-              <span>Certified FIDE Academy</span>
+              <span>Whatsapp +91 98 64 64 64 81</span>
               <Sparkles className="w-4 h-4 text-orange-500" />
             </div>
 
@@ -112,7 +112,7 @@ export function HeroSection() {
               >
                 <a href="https://telanganachessacademy.com/tournaments" target="_blank">
                   <Trophy className="w-6 h-6 mr-2" />
-                  EVENTS
+                  Events & Tournaments
                   <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </a>
               </Button>
@@ -122,7 +122,7 @@ export function HeroSection() {
                 size="lg"
                 className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 hover:opacity-90 text-white font-bold h-16 px-8 rounded-2xl shadow-2xl transition-all duration-300 text-lg group animate-pulse-glow"
               >
-                <a href="https://coaching.telanganachessacademy.com/login" target="_blank">
+                <a href="https://svc-ui-7.netlify.app/login" target="_blank">
                   <Users className="w-6 h-6 mr-2" />
                   ONLINE COACHING
                   <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
