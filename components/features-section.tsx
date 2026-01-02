@@ -17,13 +17,13 @@ export function FeaturesSection() {
       icon: Monitor,
       title: "Live Digital Classrooms",
       description:
-        "Experience seamless learning with interactive 1-on-1 and group sessions. Our 'Open Classroom' technology brings the academy to your home.",
+        "Experience seamless learning with interactive 1-on-1 and group sessions. Our 'Open Classroom' technology brings the school to your home.",
       image: "https://images.unsplash.com/photo-1593642532400-2682810df593?auto=format&fit=crop&q=80&w=800", // Student/Laptop
       color: "orange",
     },
     {
       icon: Users,
-      title: "Academy Management",
+      title: "school Management",
       description:
         "A centralized dashboard for coaches and parents. Track ELO ratings, tournament history, and attendance with professional analytics.",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800", // Analytics/Dashboard

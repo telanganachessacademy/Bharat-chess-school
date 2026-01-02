@@ -27,10 +27,10 @@ export default function AboutPage() {
       <section className="pt-32 pb-16 px-4 bg-gradient-to-br from-background to-muted/50">
         <div className="max-w-6xl mx-auto text-center">
           <Badge className="mb-6 bg-blue-700 text-white px-6 py-2 text-lg">
-            About Our Academy
+            About Our school
           </Badge>
           <h1 className="text-5xl md:text-7xl font-bold mb-8 text-gray-900">
-            Bharat chess academy
+            Bharat chess school
           </h1>
           <p className="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-8">
             Nurturing chess champions since 2010, we are dedicated to developing
@@ -92,7 +92,7 @@ export default function AboutPage() {
                 <Star className="w-16 h-16 mb-6 text-white" />
                 <h3 className="text-3xl font-bold mb-4">Our Vision</h3>
                 <p className="text-lg leading-relaxed opacity-90">
-                  To be the premier chess academy in India, producing national and
+                  To be the premier chess school in India, producing national and
                   international champions while making chess accessible to every
                   aspiring player.
                 </p>
@@ -143,7 +143,7 @@ export default function AboutPage() {
               <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
                 <p>
                   Founded in 2010 by Grandmaster Rajesh Kumar, Telangana Chess
-                  Academy began as a small coaching center with just 10 students.
+                  school began as a small coaching center with just 10 students.
                   Our founder's vision was to create a nurturing environment where
                   young minds could develop their chess skills while building
                   character.

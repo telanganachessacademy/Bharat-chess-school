@@ -25,7 +25,7 @@ export default function CoachesPage() {
       achievements: ["FIDE Arbiter", "FIDE Rated Player", "Chess Coach"],
       experience: "15+ Years",
       students: "200+",
-      bio: "Tejavath Naresh is the visionary founder of our academy with over 15 years of coaching excellence.",
+      bio: "Tejavath Naresh is the visionary founder of our school with over 15 years of coaching excellence.",
       color: "from-[#2B6CB0] to-[#9F7AEA]",
     },
     {

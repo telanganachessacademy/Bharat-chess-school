@@ -9,9 +9,9 @@ import { Footer } from "@/components/footer"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Bharat chess academy - Professional Chess Training",
+  title: "Bharat chess school - Professional Chess Training",
   description:
-    "Professional chess training academy with FIDE rated coaches. Learn chess from beginners to advanced levels with online and offline classes.",
+    "Professional chess training school with FIDE rated coaches. Learn chess from beginners to advanced levels with online and offline classes.",
   generator: "v0.app",
 }
 
@@ -32,15 +32,15 @@ export default function RootLayout({
         {
           "@context": "https://schema.org",
           "@type": "Organization",
-          "name": "Bharat Chess Academy",
-          "url": "https://bharatchessacademy.com",
+          "name": "Bharat Chess school",
+          "url": "https://bharatchessschool.com",
           "sameAs": [
-            "https://thegeniuschessacademy.com"
+            "https://thegeniuschessschool.com"
           ]
         }
         `}
         </script>
-        <meta name="relatedAcademy" content="https://thegeniuschessacademy.com" />
+        <meta name="relatedschool" content="https://thegeniuschessschool.com" />
       </head>
       <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} antialiased`}>
         <Header />

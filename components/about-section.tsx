@@ -34,7 +34,7 @@ export function AboutSection() {
   ];
 
   const institutes = [
-    { name: "Bharat Chess Academy", url: "https://www.bharatchessacademy.com" },
+    { name: "Bharat Chess school", url: "https://www.bharatchessschool.com" },
     { name: "Hyderabad Chess Institute", url: "https://www.hyderabadchessinstitute.com" },
   ];
 
@@ -130,7 +130,7 @@ export function AboutSection() {
 
                 <div className="space-y-4">
                   {[
-                    "Visit bharatchessacademy.com",
+                    "Visit bharatchessschool.com",
                     "Click 'Online Coaching' button",
                     "Enter your credentials below"
                   ].map((step, i) => (
@@ -173,7 +173,7 @@ export function AboutSection() {
                     </div>
                   </div>
 
-                  <Link href="https://coaching.telanganachessacademy.com/" target="_blank">
+                  <Link href="https://coaching.telanganachessschool.com/" target="_blank">
                     <button className="w-full mt-6 bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 rounded-lg transition-colors flex items-center justify-center gap-2">
                       Login Now <ChevronRight className="w-4 h-4" />
                     </button>

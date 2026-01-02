@@ -121,7 +121,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Email Us</p>
-                      <p className="text-lg font-semibold text-white break-all">bharatchessacademy@gmail.com</p>
+                      <p className="text-lg font-semibold text-white break-all">bharatchessschool@gmail.com</p>
                       <p className="text-sm text-slate-400">Online Support</p>
                     </div>
                   </div>
@@ -253,7 +253,7 @@ export default function ContactPage() {
         <div className="container mx-auto max-w-7xl">
           <div className="rounded-3xl overflow-hidden shadow-xl border border-slate-200 h-[400px] relative group">
             <iframe
-              title="Academy Location"
+              title="school Location"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.8902674607427!2d78.50310917499912!3d17.322055904365462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9992786f1711%3A0xc2a03126f2eff5c4!2s11-13-75%20Road%20No%202%2C%20Alkapuri%2C%20Kothapet%2C%20Hyderabad%2C%20Telangana%20500035!5e0!3m2!1sen!2sin!4v1694871600000!5m2!1sen!2sin"
               width="100%"
               height="100%"

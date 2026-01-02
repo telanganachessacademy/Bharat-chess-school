@@ -13,7 +13,7 @@ export function EventsPreview() {
       month: "OCT",
       year: "2025",
       time: "10:00 AM",
-      location: "Main Academy Hall",
+      location: "Main school Hall",
       type: "Tournament",
       participants: "32/50 Slots",
       icon: Trophy,
